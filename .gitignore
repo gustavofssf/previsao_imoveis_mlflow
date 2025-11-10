@@ -55,6 +55,10 @@ cover/
 *.mo
 *.pot
 
+# MLflow machine learning
+*.csv
+mlruns
+
 # Django stuff:
 *.log
 local_settings.py
